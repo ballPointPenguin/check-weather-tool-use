@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv --version)",
+      "WebFetch(domain:publicapis.io)",
+      "Bash(uv init *)",
+      "Bash(uv add *)",
+      "Bash(uv run *)"
+    ]
+  }
+}
