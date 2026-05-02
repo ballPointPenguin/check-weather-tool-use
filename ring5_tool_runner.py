@@ -96,7 +96,7 @@ def main():
     print(f"Location: {args.location} | Units: {unit_label}\n")
 
     final = client.beta.messages.tool_runner(
-        model="claude-opus-4-6",
+        model="claude-haiku-4-5",
         max_tokens=1024,
         tools=[geocode_location, make_weather_tool(args.use_metric)],
         messages=[{
